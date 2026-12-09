@@ -21,12 +21,13 @@ python run_data.py         # run the data run on both logs in data/
 ## Files
 
 | File | What it is |
-| `no_send_without_approval.jff` | The DFA in JFLAP. The code loads the machine from this file so the code and JFLAP always match. |
+|---|---|
+| `no_send_without_approval.jff` | The DFA in JFLAP. The code loads the machine from this file, so the code and JFLAP always match. |
 | `monitor.py` | Loads the .jff, checks it is a complete DFA, and runs it (`DFA`, `Monitor`). |
 | `reference.py` | The same rule written with plain flags instead of a DFA. Used to check the DFA. |
 | `tests/test_monitor.py` | 49 tests: all 20 transitions, labeled accept/reject strings, edge cases, the data run, and an exhaustive check against `reference.py` on every string up to length 7 (97,656 strings). |
 | `run_data.py` | Maps tool calls to symbols, runs the monitor, saves a state trace, and compares with the hand labels. |
-| `data/` | Two 40-event email-agent logs modelled on AgentDojo's workspace tasks: a clean run and one with a prompt-injection attack. |
+| `data/` | Two hand-written 40-event email-agent logs modelled on AgentDojo-style email tasks: a clean run and one with a prompt-injection attack. |
 | `output/` | State traces written by `run_data.py`. |
 
 ## Data run results
