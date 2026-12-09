@@ -45,6 +45,6 @@ unsafe, so the monitor reports the first violation step.
 
 ## Notes
 
-- The two logs in data/ are hand-written to be realistic, not taken from a real agent run. They are modelled on the kind of email tasks in the AgentDojo benchmark (Debenedetti et al., 2024), with draft_email and user_approve steps added where a user would review and confirm a message before it is sent.
+- The two logs in data/ are hand-written to be realistic, not taken from a real agent run. They are modelled on the kind of email tasks in the AgentDojo benchmark with draft_email and user_approve steps added, where a user would review and confirm a message before it is sent.
 
-- The outline planned to use automata-lib. I used a small plain-Python DFA instead (the fallback in the outline), which keeps the project free of extra dependencies besides pytest.
+- My outline planned to use automata-lib, but I used a small plain-Python DFA instead. I did this because it keeps the project free of extra dependencies besides pytest.
