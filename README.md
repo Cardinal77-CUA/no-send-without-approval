@@ -1,6 +1,6 @@
 # No Send Without Approval: A DFA Guardrail for AI Agents
 
-CSC 212 Theory of Computing, Fall 2026 class project (idea A3). Blake Simonson.
+CSC 212 Theory of Computing, Fall 2026 class project (idea A3)
 
 A 4-state DFA that watches an AI email agent's tool-call log and flags any
 `send` that happens before the latest draft is approved, or that reuses an
